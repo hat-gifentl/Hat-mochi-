@@ -1,4 +1,7 @@
- Hat-Mochi
+<p align="center">
+  <img src="assets/logo.png" width="500">
+</p>
+Hat-Mochi
 
 Open-Source Animated OLED Companion
 
