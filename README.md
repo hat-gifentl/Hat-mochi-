@@ -17,3 +17,4 @@ Platform: ESP32
 Display: SSD1306 OLED 128×64
 
 License: MIT (planned)
+If you have any questions, write to me on Telegram channel:@alehat_github
